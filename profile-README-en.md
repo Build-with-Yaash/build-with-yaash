@@ -10,7 +10,7 @@ HOW TO USE:
 
 ### Robotics • IoT • AI • 3D Printing, learn by building 🚀
 
-I've been working with robotics, IoT and 3D printing for **3+ years** and have trained students at **50+ schools** through hands-on, project-based sessions. Here I share the code, circuit diagrams and 3D models behind my projects so you can build them yourself.
+I've been working with robotics, IoT and 3D printing for **5+ years** and have trained students at **50+ schools** through hands-on, project-based sessions. Here I share the code, circuit diagrams and 3D models behind my projects so you can build them yourself.
 
 ---
 
