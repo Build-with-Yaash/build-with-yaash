@@ -29,7 +29,7 @@ I've been working with robotics, IoT and 3D printing for **5+ years** and have t
 | Platform | Link |
 |---|---|
 | YouTube | [https://www.youtube.com/@build_with_yaash] |
-| Instagram | [https://www.instagram.com/build_with_yaash?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw%3D%3D] |
+| Instagram | [https://www.instagram.com/build_with_yaash?knvt=MTJpd2Rjc3dyMjg1Yw==] |
 
 ---
 
