@@ -62,8 +62,6 @@ I've been working with robotics, IoT and 3D printing for **5+ years** and have t
 - 🌐 **WordPress websites + AI automation** for local businesses
 - 🖨️ **3D printing** services
 
-📩 WhatsApp / Email: [YOUR_CONTACT]
-
 ---
 
 ⭐ If you like a project, give the repo a **star**!
